@@ -1,0 +1,19 @@
+table,
+thead,
+tbody,
+tr {
+  background-color: orange;
+  font-size: 30px;
+  text-align: center;
+  border-collapse: collapse;
+}
+th,
+td {
+  border: 1px solid red;
+}
+button {
+  color: aliceblue;
+  background-color: rebeccapurple;
+  border: none;
+  padding: 10px 20px;
+}
